@@ -1,5 +1,6 @@
 #include <jni.h>
 #include <string>
+#include "Addition.h"
 
 extern "C" JNIEXPORT jstring JNICALL
 Java_com_rahul_nativecalculator_MainActivity_stringFromJNI(
