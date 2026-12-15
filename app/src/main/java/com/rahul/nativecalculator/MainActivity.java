@@ -36,4 +36,6 @@ public class MainActivity extends AppCompatActivity {
     public native String stringFromJNI();
 
     public native int getNumber();
+
+    public native double getAddition(double a, double b);
 }
