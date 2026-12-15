@@ -26,7 +26,9 @@ public class MainActivity extends AppCompatActivity {
         // Example of a call to a native method
         TextView tv = binding.sampleText;
         tv.setText(stringFromJNI());
-        binding.numberText.setText(String.valueOf(getNumber()));
+
+        double result = getAddition(5.8,8.2);
+        binding.numberText.setText(String.valueOf(result));
     }
 
     /**
