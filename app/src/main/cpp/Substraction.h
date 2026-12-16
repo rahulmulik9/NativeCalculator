@@ -8,8 +8,8 @@
 
 class Substraction {
 
+public:
     double getSubstraction(double firstNumber, double secondNumber);
-
 };
 
 
