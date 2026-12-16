@@ -3,3 +3,8 @@
 //
 
 #include "Substraction.h"
+
+double Substraction::getSubstraction(double firstNumber, double secondNumber){
+    return firstNumber-secondNumber;
+}
+
