@@ -8,6 +8,10 @@
 
 class Substraction {
 
+    double getSubstraction(double firstNumber, double secondNumber){
+        return firstNumber-secondNumber;
+    }
+
 };
 
 
