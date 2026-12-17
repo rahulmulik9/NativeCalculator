@@ -27,7 +27,7 @@ public class MainActivity extends AppCompatActivity {
         TextView tv = binding.sampleText;
         tv.setText(stringFromJNI());
 
-        double result = getAddition(5.8,8.2);
+        double result = getSubstraction(15.8,8.8);
         binding.numberText.setText(String.valueOf(result));
     }
 
@@ -42,4 +42,6 @@ public class MainActivity extends AppCompatActivity {
     public native double getAddition(double a, double b);
 
     public native double getSubstraction(double a, double b);
+
+    public native double getMultiplication(double a, double b);
 }
