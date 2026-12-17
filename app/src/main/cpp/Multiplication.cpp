@@ -3,3 +3,7 @@
 //
 
 #include "Multiplication.h"
+
+double Multiplication::getMultiplication(double  a, double  b){
+    return a*b;
+}
