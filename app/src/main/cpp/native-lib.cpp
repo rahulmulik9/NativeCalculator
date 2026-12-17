@@ -2,6 +2,7 @@
 #include <string>
 #include "Addition.h"
 #include "Substraction.h"
+#include "Multiplication.h"
 
 extern "C" JNIEXPORT jstring JNICALL
 Java_com_rahul_nativecalculator_MainActivity_stringFromJNI(
@@ -44,4 +45,15 @@ Java_com_rahul_nativecalculator_MainActivity_getSubstraction(
         jdouble b) {
     Substraction substraction;                  // create the object on the stack; freed automatically at the end of the function (RAII)
     return substraction.getSubstraction(a, b);
+}
+
+
+extern "C" JNIEXPORT jdouble JNICALL
+Java_com_rahul_nativecalculator_MainActivity_getMultiplication(
+        JNIEnv* env,
+        jobject /* this */,
+        jdouble a,          // first Java argument (double)
+        jdouble b) {
+    Multiplication multiplicaiton;                  // create the object on the stack; freed automatically at the end of the function (RAII)
+    return multiplicaiton.getMultiplication(a, b);
 }
