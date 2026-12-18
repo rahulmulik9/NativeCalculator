@@ -3,6 +3,7 @@
 #include "Addition.h"
 #include "Substraction.h"
 #include "Multiplication.h"
+#include "Divide.h"
 
 extern "C" JNIEXPORT jstring JNICALL
 Java_com_rahul_nativecalculator_MainActivity_stringFromJNI(
@@ -56,4 +57,14 @@ Java_com_rahul_nativecalculator_MainActivity_getMultiplication(
         jdouble b) {
     Multiplication multiplicaiton;                  // create the object on the stack; freed automatically at the end of the function (RAII)
     return multiplicaiton.getMultiplication(a, b);
+}
+
+extern "C" JNIEXPORT jdouble JNICALL
+Java_com_rahul_nativecalculator_MainActivity_getDivide(
+        JNIEnv* env,
+        jobject /* this */,
+        jdouble a,          // first Java argument (double)
+        jdouble b) {
+    Divide Divide;                  // create the object on the stack; freed automatically at the end of the function (RAII)
+    return Divide.getDivide(a, b);
 }
