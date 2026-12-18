@@ -44,4 +44,6 @@ public class MainActivity extends AppCompatActivity {
     public native double getSubstraction(double a, double b);
 
     public native double getMultiplication(double a, double b);
+
+    public native double getDivide(double a, double b);
 }
