@@ -7,7 +7,10 @@
 
 
 class Divide {
+public:
+    double getDivide(double a, double b){
 
+    }
 };
 
 
