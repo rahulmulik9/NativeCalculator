@@ -27,7 +27,7 @@ public class MainActivity extends AppCompatActivity {
         TextView tv = binding.sampleText;
         tv.setText(stringFromJNI());
 
-        double result = getSubstraction(15.8,8.8);
+        double result = getDivide(15.8,8.8);
         binding.numberText.setText(String.valueOf(result));
     }
 
