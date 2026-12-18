@@ -29,7 +29,8 @@ add_library(${CMAKE_PROJECT_NAME} SHARED
         native-lib.cpp
         Addition.cpp
         Substraction.cpp
-        Multiplication.cpp)   #for extra class that have added
+        Multiplication.cpp
+        Divide.cpp)   #for extra class that have added
 
 # Specifies libraries CMake should link to your target library. You
 # can link libraries from various origins, such as libraries defined in this
